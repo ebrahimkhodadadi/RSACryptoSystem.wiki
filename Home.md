@@ -1,0 +1,2 @@
+### if just want to sign message to defence from [Man-in-the-middle attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack) just use sign mode
+but if want to use end [End-to-end encryption](https://en.wikipedia.org/wiki/End-to-end_encryption) use Encryption and Decryption
